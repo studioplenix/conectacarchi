@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <g fill="none" stroke="#ffffff" stroke-opacity=".09" stroke-width="2">
+    <path d="M0 100 Q40 75 80 100 T160 100"/>
+    <path d="M0 65 Q40 40 80 65 T160 65"/>
+    <path d="M0 30 Q40 5 80 30 T160 30"/>
+  </g>
+</svg>

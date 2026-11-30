@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-labelledby="t d">
+  <title id="t">Páramo del Carchi</title>
+  <desc id="d">Ilustración de montañas andinas con un volcán nevado, el sol, frailejones del páramo y un pequeño negocio local con toldo naranja.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f0ff"/>
+      <stop offset="1" stop-color="#f3fbef"/>
+    </linearGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ed4ac"/>
+      <stop offset="1" stop-color="#6bb682"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e9a64"/>
+      <stop offset="1" stop-color="#1b7a4f"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="560" height="440" rx="32"/></clipPath>
+    <g id="frailejon">
+      <rect x="-5" y="-4" width="10" height="46" rx="4" fill="#6b5b45"/>
+      <g fill="#d6e3c6">
+        <ellipse cx="0" cy="-16" rx="6" ry="17"/>
+        <ellipse cx="0" cy="-16" rx="6" ry="17" transform="rotate(-35 0 -2)"/>
+        <ellipse cx="0" cy="-16" rx="6" ry="17" transform="rotate(35 0 -2)"/>
+        <ellipse cx="0" cy="-16" rx="6" ry="17" transform="rotate(-70 0 -2)"/>
+        <ellipse cx="0" cy="-16" rx="6" ry="17" transform="rotate(70 0 -2)"/>
+      </g>
+      <circle cx="0" cy="-4" r="5" fill="#f5c84b"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="560" height="440" fill="url(#sky)"/>
+    <circle cx="430" cy="105" r="78" fill="#ffd43b" opacity=".22"/>
+    <circle cx="430" cy="105" r="44" fill="#ffd43b"/>
+    <g fill="#ffffff" opacity=".95">
+      <ellipse cx="120" cy="92" rx="48" ry="15"/>
+      <ellipse cx="150" cy="80" rx="30" ry="16"/>
+      <ellipse cx="300" cy="62" rx="36" ry="11"/>
+    </g>
+    <path d="M0 290 L110 222 L190 246 L292 150 L322 140 L352 154 L470 238 L560 214 V440 H0 Z" fill="#a8c5d4"/>
+    <path d="M292 150 L322 140 L352 154 L340 168 L325 158 L309 171 Z" fill="#ffffff"/>
+    <path d="M0 318 C100 268 180 300 262 280 S420 246 560 288 V440 H0 Z" fill="url(#hillBack)"/>
+    <g transform="translate(366 262)">
+      <rect x="0" y="24" width="108" height="66" rx="4" fill="#fffaf0"/>
+      <path d="M-8 26 L54 0 L116 26 Z" fill="#c2410c"/>
+      <g>
+        <rect x="0" y="30" width="13.5" height="13" fill="#f76707"/>
+        <rect x="13.5" y="30" width="13.5" height="13" fill="#ffffff"/>
+        <rect x="27" y="30" width="13.5" height="13" fill="#f76707"/>
+        <rect x="40.5" y="30" width="13.5" height="13" fill="#ffffff"/>
+        <rect x="54" y="30" width="13.5" height="13" fill="#f76707"/>
+        <rect x="67.5" y="30" width="13.5" height="13" fill="#ffffff"/>
+        <rect x="81" y="30" width="13.5" height="13" fill="#f76707"/>
+        <rect x="94.5" y="30" width="13.5" height="13" fill="#ffffff"/>
+      </g>
+      <rect x="12" y="52" width="32" height="24" rx="3" fill="#bde0fe"/>
+      <rect x="64" y="50" width="28" height="40" rx="3" fill="#1b7a4f"/>
+      <circle cx="86" cy="71" r="2" fill="#f5b301"/>
+      <rect x="20" y="10" width="68" height="14" rx="3" fill="#ffffff" opacity="0"/>
+    </g>
+    <path d="M0 372 C120 330 220 362 320 346 S480 318 560 350 V440 H0 Z" fill="url(#hillFront)"/>
+    <path d="M250 440 C276 404 300 382 360 352" fill="none" stroke="#f1e3c4" stroke-width="16" stroke-linecap="round"/>
+    <use href="#frailejon" transform="translate(70 380) scale(1.25)"/>
+    <use href="#frailejon" transform="translate(140 398) scale(.9)"/>
+    <use href="#frailejon" transform="translate(196 372) scale(1.05)"/>
+    <use href="#frailejon" transform="translate(500 392) scale(1.15)"/>
+    <use href="#frailejon" transform="translate(30 410) scale(.8)"/>
+  </g>
+</svg>

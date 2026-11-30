@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conecta Carchi · Empleo, talento y promociones del Carchi</title>
+  <meta name="description" content="Bolsa de empleo, hojas de vida y promociones de negocios locales de la provincia del Carchi: Tulcán, Montúfar, Bolívar, Espejo, Mira y San Pedro de Huaca.">
+  <meta name="theme-color" content="#1b7a4f">
+  <meta property="og:title" content="Conecta Carchi">
+  <meta property="og:description" content="Encuentra empleo, publica tu hoja de vida y descubre promociones locales del Carchi.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- =================================================================
+     ÍCONOS (sprite SVG en línea)
+     Van dentro del HTML porque los navegadores bloquean <use> hacia un
+     archivo externo cuando la página se abre con doble clic (file://).
+     Uso: <svg class="icon"><use href="#i-search"></use></svg>
+     ================================================================= -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><path d="M7 7h.01"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L23 10M1 14l4.6 4.4A9 9 0 0 0 20.5 15"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M22 3H2l8 9.5V19l4 2v-8.5z"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-navigation" viewBox="0 0 24 24"><path d="M3 11 22 2l-9 19-2-8z"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 21h10M12 21v-9"/><path d="M12 12C12 8 9 5.5 4 5.5c0 4 3 6.5 8 6.5z"/><path d="M12 10c0-3.5 2.5-6 7-6 0 3.5-2.5 6-7 6z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+<!-- ================================ ENCABEZADO ================================ -->
+<header class="site-header">
+  <div class="container header__inner">
+    <a class="brand" href="#inicio" aria-label="Conecta Carchi, ir al inicio">
+      <img src="assets/img/logo.svg" alt="" width="38" height="38">
+      <span class="brand__text">Conecta<strong>Carchi</strong></span>
+    </a>
+
+    <nav id="mainNav" class="nav" aria-label="Navegación principal" data-open="false">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#inicio" data-nav="inicio">Inicio</a></li>
+        <li><a class="nav__link" href="#empleos" data-nav="empleos">Empleos</a></li>
+        <li><a class="nav__link" href="#talento" data-nav="talento">Hojas de vida</a></li>
+        <li><a class="nav__link" href="#promociones" data-nav="promociones">Promociones</a></li>
+        <li data-auth hidden><a class="nav__link" href="#panel" data-nav="panel">Mi negocio</a></li>
+        <li class="nav__auth" data-guest>
+          <button type="button" class="btn btn--secondary btn--block" data-action="open-auth" data-mode="login">Iniciar sesión</button>
+          <button type="button" class="btn btn--primary btn--block" data-action="open-auth" data-mode="register">Registrar mi negocio</button>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <!-- Visitantes: solo los negocios necesitan cuenta -->
+      <div class="guest-actions" data-guest>
+        <button type="button" class="btn btn--ghost btn--sm hide-sm" data-action="open-auth" data-mode="login">Iniciar sesión</button>
+        <button type="button" class="btn btn--primary btn--sm" data-action="open-auth" data-mode="register"><svg class="icon" aria-hidden="true"><use href="#i-store"></use></svg><span>Registrar negocio</span></button>
+      </div>
+
+      <!-- Negocio con sesión iniciada -->
+      <div class="user-menu" data-auth hidden>
+        <button id="userMenuBtn" type="button" class="user-btn" aria-expanded="false" aria-controls="userMenu" aria-haspopup="true">
+          <span id="userAvatar" class="avatar avatar--xs" aria-hidden="true">N</span>
+          <span class="user-btn__text"><strong id="userBusiness">Mi negocio</strong><small id="userDocType"></small></span>
+          <span class="user-btn__caret" aria-hidden="true">▾</span>
+          <span class="sr-only">Menú de la cuenta</span>
+        </button>
+        <div id="userMenu" class="user-menu__list" hidden>
+          <a href="#panel/vacante"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg> Publicar vacante</a>
+          <a href="#panel/promocion"><svg class="icon" aria-hidden="true"><use href="#i-tag"></use></svg> Publicar promoción</a>
+          <a href="#panel/mis-publicaciones"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg> Mis publicaciones</a>
+          <button type="button" data-action="logout"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg> Cerrar sesión</button>
+        </div>
+      </div>
+      <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- =============================================================================
+     VISTA: INICIO
+     ============================================================================= -->
+<section class="view" id="view-inicio" data-view="inicio" aria-labelledby="homeTitle">
+
+  <!-- Hero + búsqueda global -->
+  <div class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <p class="eyebrow-pill"><span class="dot" aria-hidden="true"></span> Hecho para la provincia del Carchi</p>
+        <h1 id="homeTitle">Trabajo, talento y promociones <span class="hl">cerca de ti</span>.</h1>
+        <p class="lead">Conecta Carchi une a jóvenes y personas que buscan empleo con los negocios y empresas de Tulcán, Montúfar, Bolívar, Espejo, Mira y San Pedro de Huaca. Encuentra vacantes, publica tu hoja de vida y descubre las promociones de tu cantón.</p>
+
+        <form id="exploreForm" class="search-card" role="search" aria-label="Buscar en todo Conecta Carchi">
+          <fieldset class="segmented">
+            <legend class="sr-only">Tipo de publicación</legend>
+            <label><input type="radio" name="type" value="all" checked><span>Todo</span></label>
+            <label><input type="radio" name="type" value="job"><span>Empleos</span></label>
+            <label><input type="radio" name="type" value="cv"><span>Hojas de vida</span></label>
+            <label><input type="radio" name="type" value="promo"><span>Promociones</span></label>
+          </fieldset>
+          <div class="search-card__row">
+            <label class="search-field">
+              <span class="sr-only">Palabra clave</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+              <input name="q" type="search" placeholder="Cargo, habilidad, negocio o producto" autocomplete="off">
+            </label>
+            <label class="search-field search-field--select">
+              <span class="sr-only">Cantón</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+              <select name="canton" data-fill="cantones" data-placeholder="Todo el Carchi"></select>
+            </label>
+            <button class="btn btn--primary btn--lg" type="submit">Buscar</button>
+          </div>
+        </form>
+
+        <div class="quick" aria-label="Búsquedas populares">
+          <span>Populares:</span>
+          <button type="button" class="chip" data-action="quick" data-q="ventas">Ventas</button>
+          <button type="button" class="chip" data-action="quick" data-q="mesero">Mesero/a</button>
+          <button type="button" class="chip" data-action="quick" data-q="pasante">Pasantías</button>
+          <button type="button" class="chip" data-action="quick" data-q="ordeño">Agro</button>
+          <button type="button" class="chip" data-action="quick" data-q="descuento">Descuentos</button>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <img src="assets/img/hero-carchi.svg" alt="" width="560" height="440">
+        <div class="float-card float-card--top">
+          <span class="float-card__icon float-card__icon--job"><svg class="icon"><use href="#i-briefcase"></use></svg></span>
+          <div><strong>Nueva vacante en Tulcán</strong><small>Vendedor/a · Sin experiencia</small></div>
+        </div>
+        <div class="float-card float-card--bottom">
+          <span class="float-card__icon float-card__icon--promo"><svg class="icon"><use href="#i-tag"></use></svg></span>
+          <div><strong>-15% en San Gabriel</strong><small>Agro El Sembrador</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Estadísticas -->
+  <section class="stats" aria-label="Cifras de la plataforma">
+    <div class="container stats__grid">
+      <div class="stat"><strong id="statJobs">0</strong><span>Vacantes vigentes</span></div>
+      <div class="stat"><strong id="statCvs">0</strong><span>Hojas de vida</span></div>
+      <div class="stat"><strong id="statPromos">0</strong><span>Promociones activas</span></div>
+      <div class="stat"><strong id="statCantons">0</strong><span>Cantones conectados</span></div>
+    </div>
+  </section>
+
+  <!-- Resultados de la búsqueda global -->
+  <section class="section" id="explorar" aria-labelledby="exploreTitle">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Explorar</p>
+          <h2 id="exploreTitle">Lo más reciente del Carchi</h2>
+          <p id="exploreCount" class="muted" aria-live="polite"></p>
+        </div>
+      </div>
+      <div id="exploreResults" class="grid grid--compact"></div>
+      <div id="exploreLinks" class="explore-links"></div>
+    </div>
+  </section>
+
+  <!-- Cantones -->
+  <section class="section section--tint" id="cantones" aria-labelledby="cantonsTitle">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Explora por cantón</p>
+          <h2 id="cantonsTitle">Oportunidades en los seis cantones</h2>
+          <p class="muted">Toca un cantón para ver sus vacantes, perfiles y promociones.</p>
+        </div>
+      </div>
+      <ul id="cantonGrid" class="canton-grid"></ul>
+    </div>
+  </section>
+
+  <!-- Para quién es -->
+  <section class="section" aria-labelledby="audienceTitle">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <div>
+          <p class="kicker">Una plataforma, tres beneficios</p>
+          <h2 id="audienceTitle">¿Qué puedes hacer en Conecta Carchi?</h2>
+        </div>
+      </div>
+      <div class="audience-grid">
+        <article class="audience audience--job">
+          <span class="audience__icon"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg></span>
+          <h3>Busco empleo</h3>
+          <p>Encuentra vacantes en tu cantón, filtra por modalidad o contrato y publica tu hoja de vida para que los negocios te encuentren.</p>
+          <div class="audience__links">
+            <a class="btn btn--primary btn--sm" href="#empleos">Ver vacantes</a>
+            <a class="btn btn--ghost btn--sm" href="#hoja-de-vida">Publicar mi hoja de vida</a>
+          </div>
+        </article>
+        <article class="audience audience--cv">
+          <span class="audience__icon"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg></span>
+          <h3>Tengo un negocio o empresa</h3>
+          <p>Publica tu vacante gratis, revisa hojas de vida de jóvenes de la zona y contáctalos directamente por WhatsApp o correo.</p>
+          <div class="audience__links">
+            <a class="btn btn--talent btn--sm" href="#panel/vacante">Publicar vacante</a>
+            <a class="btn btn--ghost btn--sm" href="#talento">Buscar talento</a>
+          </div>
+        </article>
+        <article class="audience audience--promo">
+          <span class="audience__icon"><svg class="icon" aria-hidden="true"><use href="#i-store"></use></svg></span>
+          <h3>Quiero vender más</h3>
+          <p>Da a conocer tus promociones y descuentos a quienes visitan la plataforma cada día: candidatos, empleadores y vecinos.</p>
+          <div class="audience__links">
+            <a class="btn btn--promo btn--sm" href="#panel/promocion">Publicar promoción</a>
+            <a class="btn btn--ghost btn--sm" href="#promociones">Ver promociones</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo funciona -->
+  <section class="section section--tint" aria-labelledby="stepsTitle">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <div>
+          <p class="kicker">¿Cómo funciona?</p>
+          <h2 id="stepsTitle">Tres pasos, sin complicaciones</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="step__num" aria-hidden="true">1</span><h3>Publica gratis</h3><p>Los negocios registran su cuenta con cédula o RUC para publicar vacantes y promociones. Quienes buscan empleo publican su hoja de vida sin cuenta.</p></li>
+        <li class="step"><span class="step__num" aria-hidden="true">2</span><h3>Descubre</h3><p>Busca en tiempo real y combina filtros por cantón, área, modalidad o tipo de publicación.</p></li>
+        <li class="step"><span class="step__num" aria-hidden="true">3</span><h3>Conecta</h3><p>Escribe directo por WhatsApp o correo con un mensaje ya preparado. Sin intermediarios.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Cierre reflexivo -->
+  <section class="section reflection" id="reflexion" aria-labelledby="reflectionTitle">
+    <div class="container">
+      <div class="reflection__head">
+        <p class="kicker">Reflexión final</p>
+        <h2 id="reflectionTitle">Lo que aprendimos y cómo nos impulsa a emprender</h2>
+        <p class="lead">Construir Conecta Carchi nos dejó aprendizajes que van mucho más allá del código. Cada uno es una herramienta para nuestro futuro emprendimiento.</p>
+      </div>
+      <div class="reflection__grid">
+        <article class="lesson">
+          <span class="lesson__icon"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></span>
+          <h3>Escuchar a la comunidad</h3>
+          <p>Una solución útil empieza por conocer las necesidades reales: jóvenes que buscan su primer empleo y negocios que necesitan personal y clientes.</p>
+        </article>
+        <article class="lesson">
+          <span class="lesson__icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg></span>
+          <h3>Organizar la información</h3>
+          <p>Estructurar datos, filtros y formularios permite que cualquier persona encuentre lo que busca en segundos, igual que un negocio ordenado atiende mejor.</p>
+        </article>
+        <article class="lesson">
+          <span class="lesson__icon"><svg class="icon" aria-hidden="true"><use href="#i-message"></use></svg></span>
+          <h3>Comunicar con claridad</h3>
+          <p>Un buen diseño, textos sencillos y mensajes amables generan confianza. Saber comunicar el valor de lo que ofrecemos es la base de cualquier venta.</p>
+        </article>
+        <article class="lesson">
+          <span class="lesson__icon"><svg class="icon" aria-hidden="true"><use href="#i-sprout"></use></svg></span>
+          <h3>Probar y mejorar</h3>
+          <p>Equivocarse, validar y corregir es parte del proceso. Cada versión del proyecto fue mejor que la anterior, y así también crece un emprendimiento.</p>
+        </article>
+      </div>
+      <blockquote class="reflection__quote">
+        <p>Planificar, conocer a nuestros clientes, aprovechar las herramientas digitales y comunicar con claridad son conocimientos que nos acompañarán cuando abramos nuestro propio negocio. Sabremos cómo darlo a conocer, cómo encontrar el talento adecuado y cómo usar la tecnología para crecer junto con nuestra provincia. <strong>Emprender en el Carchi es posible cuando nos conectamos.</strong></p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Llamado a la acción -->
+  <section class="cta" aria-labelledby="ctaTitle">
+    <div class="container cta__inner">
+      <div>
+        <h2 id="ctaTitle">¿Tienes un negocio en el Carchi?</h2>
+        <p>Registra tu negocio con tu cédula o RUC y publica vacantes y promociones gratis.</p>
+      </div>
+      <div class="cta__actions">
+        <a class="btn btn--white" href="#panel/vacante">Publicar vacante</a>
+        <a class="btn btn--outline-white" href="#panel/promocion">Publicar promoción</a>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- =============================================================================
+     VISTA: EMPLEOS
+     ============================================================================= -->
+<section class="view" id="view-empleos" data-view="empleos" aria-labelledby="jobsTitle" hidden>
+  <header class="page-hero page-hero--job">
+    <div class="container">
+      <p class="kicker">Bolsa de empleo</p>
+      <h1 id="jobsTitle">Vacantes de empleo en el Carchi</h1>
+      <p class="lead">Ofertas publicadas por negocios y empresas de la provincia. Muchas son aptas para tu primer empleo.</p>
+    </div>
+  </header>
+
+  <div class="container listing">
+    <details class="filters">
+      <summary class="filters__toggle"><svg class="icon" aria-hidden="true"><use href="#i-filter"></use></svg> Filtros <span id="jobsFilterBadge" class="count-badge" hidden>0</span></summary>
+      <form id="jobsFilters" class="filters__body" aria-label="Filtrar vacantes">
+        <div class="field">
+          <label for="jobsQ">Buscar</label>
+          <div class="input-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><input id="jobsQ" name="q" type="search" placeholder="Cargo, empresa o palabra clave" autocomplete="off"></div>
+        </div>
+        <div class="field">
+          <label for="jobsCanton">Cantón</label>
+          <select id="jobsCanton" name="canton" data-fill="cantones" data-placeholder="Todos los cantones"></select>
+        </div>
+        <div class="field">
+          <label for="jobsCategory">Área</label>
+          <select id="jobsCategory" name="category" data-fill="jobCategories" data-placeholder="Todas las áreas"></select>
+        </div>
+        <fieldset class="field">
+          <legend>Modalidad</legend>
+          <div class="pill-group" data-checks="modalidades" data-name="modality"></div>
+        </fieldset>
+        <fieldset class="field">
+          <legend>Tipo de contrato</legend>
+          <div class="pill-group" data-checks="contratos" data-name="contract"></div>
+        </fieldset>
+        <fieldset class="field">
+          <legend>Preferencias</legend>
+          <label class="switch"><input type="checkbox" name="firstJob" data-flag data-chip="Sin experiencia"><span>Aptas sin experiencia</span></label>
+          <label class="switch"><input type="checkbox" name="saved" data-flag data-chip="Solo guardadas"><span>Solo guardadas</span></label>
+        </fieldset>
+        <button type="reset" class="btn btn--ghost btn--block">Limpiar filtros</button>
+      </form>
+    </details>
+
+    <div class="listing__main">
+      <div class="toolbar">
+        <p id="jobsCount" class="toolbar__count" aria-live="polite"></p>
+        <label class="toolbar__sort">
+          <span>Ordenar por</span>
+          <select name="sort" form="jobsFilters">
+            <option value="recent">Más recientes</option>
+            <option value="salary">Mejor remuneración</option>
+            <option value="closing">Cierran pronto</option>
+          </select>
+        </label>
+      </div>
+      <div id="jobsChips" class="chips" hidden></div>
+      <div id="jobsList" class="grid"></div>
+      <div id="jobsEmpty" class="empty" hidden>
+        <img src="assets/img/empty-state.svg" alt="" width="120" height="120">
+        <h2>No encontramos vacantes con esos filtros</h2>
+        <p>Prueba con otro cantón o palabra clave. Se publican ofertas nuevas cada día.</p>
+        <button type="button" class="btn btn--secondary" data-action="clear-filters" data-listing="jobs">Limpiar filtros</button>
+      </div>
+      <button id="jobsMore" type="button" class="btn btn--secondary btn--center" hidden>Cargar más vacantes</button>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================================
+     VISTA: HOJAS DE VIDA (TALENTO)
+     ============================================================================= -->
+<section class="view" id="view-talento" data-view="talento" aria-labelledby="cvsTitle" hidden>
+  <header class="page-hero page-hero--cv">
+    <div class="container">
+      <p class="kicker">Talento del Carchi</p>
+      <h1 id="cvsTitle">Hojas de vida de jóvenes y profesionales</h1>
+      <p class="lead">Empleadores: encuentren personas de la zona listas para trabajar. ¿Buscas empleo? Publica tu hoja de vida gratis, sin crear cuenta.</p>
+      <a class="btn btn--talent page-hero__cta" href="#hoja-de-vida"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg> Publicar mi hoja de vida</a>
+    </div>
+  </header>
+
+  <div class="container listing">
+    <details class="filters">
+      <summary class="filters__toggle"><svg class="icon" aria-hidden="true"><use href="#i-filter"></use></svg> Filtros <span id="cvsFilterBadge" class="count-badge" hidden>0</span></summary>
+      <form id="cvsFilters" class="filters__body" aria-label="Filtrar hojas de vida">
+        <div class="field">
+          <label for="cvsQ">Buscar</label>
+          <div class="input-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><input id="cvsQ" name="q" type="search" placeholder="Habilidad, cargo o nombre" autocomplete="off"></div>
+        </div>
+        <div class="field">
+          <label for="cvsCanton">Cantón</label>
+          <select id="cvsCanton" name="canton" data-fill="cantones" data-placeholder="Todos los cantones"></select>
+        </div>
+        <div class="field">
+          <label for="cvsCategory">Área de interés</label>
+          <select id="cvsCategory" name="category" data-fill="jobCategories" data-placeholder="Todas las áreas"></select>
+        </div>
+        <div class="field">
+          <label for="cvsEducation">Formación</label>
+          <select id="cvsEducation" name="education" data-fill="niveles" data-placeholder="Cualquier nivel"></select>
+        </div>
+        <fieldset class="field">
+          <legend>Disponibilidad</legend>
+          <div class="pill-group" data-checks="disponibilidad" data-name="availability"></div>
+        </fieldset>
+        <fieldset class="field">
+          <legend>Preferencias</legend>
+          <label class="switch"><input type="checkbox" name="firstJob" data-flag data-chip="Buscan primer empleo"><span>Buscan su primer empleo</span></label>
+          <label class="switch"><input type="checkbox" name="saved" data-flag data-chip="Solo guardados"><span>Solo guardados</span></label>
+        </fieldset>
+        <button type="reset" class="btn btn--ghost btn--block">Limpiar filtros</button>
+      </form>
+    </details>
+
+    <div class="listing__main">
+      <div class="toolbar">
+        <p id="cvsCount" class="toolbar__count" aria-live="polite"></p>
+        <label class="toolbar__sort">
+          <span>Ordenar por</span>
+          <select name="sort" form="cvsFilters">
+            <option value="recent">Más recientes</option>
+            <option value="experience">Más experiencia</option>
+            <option value="name">Nombre (A–Z)</option>
+          </select>
+        </label>
+      </div>
+      <div id="cvsChips" class="chips" hidden></div>
+      <div id="cvsList" class="grid"></div>
+      <div id="cvsEmpty" class="empty" hidden>
+        <img src="assets/img/empty-state.svg" alt="" width="120" height="120">
+        <h2>No hay perfiles con esos filtros</h2>
+        <p>Amplía la búsqueda a todo el Carchi o quita algún filtro.</p>
+        <button type="button" class="btn btn--secondary" data-action="clear-filters" data-listing="cvs">Limpiar filtros</button>
+      </div>
+      <button id="cvsMore" type="button" class="btn btn--secondary btn--center" hidden>Cargar más perfiles</button>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================================
+     VISTA: PROMOCIONES
+     ============================================================================= -->
+<section class="view" id="view-promociones" data-view="promociones" aria-labelledby="promosTitle" hidden>
+  <header class="page-hero page-hero--promo">
+    <div class="container">
+      <p class="kicker">Vitrina de negocios locales</p>
+      <h1 id="promosTitle">Promociones y descuentos del Carchi</h1>
+      <p class="lead">Apoya a los emprendimientos de tu cantón y ahorra. ¿Tienes un negocio? <a href="#panel/promocion">Publica tu promoción gratis</a>.</p>
+    </div>
+  </header>
+
+  <div class="container listing">
+    <details class="filters">
+      <summary class="filters__toggle"><svg class="icon" aria-hidden="true"><use href="#i-filter"></use></svg> Filtros <span id="promosFilterBadge" class="count-badge" hidden>0</span></summary>
+      <form id="promosFilters" class="filters__body" aria-label="Filtrar promociones">
+        <div class="field">
+          <label for="promosQ">Buscar</label>
+          <div class="input-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><input id="promosQ" name="q" type="search" placeholder="Negocio, producto o servicio" autocomplete="off"></div>
+        </div>
+        <div class="field">
+          <label for="promosCanton">Cantón</label>
+          <select id="promosCanton" name="canton" data-fill="cantones" data-placeholder="Todos los cantones"></select>
+        </div>
+        <div class="field">
+          <label for="promosCategory">Categoría</label>
+          <select id="promosCategory" name="category" data-fill="promoCategories" data-placeholder="Todas las categorías"></select>
+        </div>
+        <fieldset class="field">
+          <legend>Preferencias</legend>
+          <label class="switch"><input type="checkbox" name="discount" data-flag data-chip="Con descuento"><span>Solo con descuento, 2x1 o regalo</span></label>
+          <label class="switch"><input type="checkbox" name="saved" data-flag data-chip="Solo guardadas"><span>Solo guardadas</span></label>
+        </fieldset>
+        <button type="reset" class="btn btn--ghost btn--block">Limpiar filtros</button>
+      </form>
+    </details>
+
+    <div class="listing__main">
+      <div class="toolbar">
+        <p id="promosCount" class="toolbar__count" aria-live="polite"></p>
+        <label class="toolbar__sort">
+          <span>Ordenar por</span>
+          <select name="sort" form="promosFilters">
+            <option value="recent">Más recientes</option>
+            <option value="ending">Terminan pronto</option>
+            <option value="discount">Mayor descuento</option>
+          </select>
+        </label>
+      </div>
+      <div id="promosChips" class="chips" hidden></div>
+      <div id="promosList" class="grid grid--promos"></div>
+      <div id="promosEmpty" class="empty" hidden>
+        <img src="assets/img/empty-state.svg" alt="" width="120" height="120">
+        <h2>No hay promociones con esos filtros</h2>
+        <p>¡Tu negocio puede ser el primero en aparecer aquí!</p>
+        <a class="btn btn--promo" href="#panel/promocion">Publicar una promoción</a>
+      </div>
+      <button id="promosMore" type="button" class="btn btn--secondary btn--center" hidden>Cargar más promociones</button>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================================
+     VISTA: PANEL DEL NEGOCIO (requiere iniciar sesión con cédula o RUC)
+     ============================================================================= -->
+<section class="view" id="view-panel" data-view="panel" aria-labelledby="panelTitle" hidden>
+  <header class="page-hero">
+    <div class="container panel-hero">
+      <div>
+        <p class="kicker">Panel de mi negocio</p>
+        <h1 id="panelTitle">Panel de mi negocio</h1>
+        <p id="panelSubtitle" class="lead">Publica vacantes y promociones, y administra lo que ya publicaste.</p>
+      </div>
+      <dl class="panel-stats" data-auth hidden>
+        <div><dt>Vacantes vigentes</dt><dd id="panelStatJobs">0</dd></div>
+        <div><dt>Promociones activas</dt><dd id="panelStatPromos">0</dd></div>
+        <div><dt>Publicaciones totales</dt><dd id="panelStatTotal">0</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <div class="container publish">
+    <!-- Aviso para visitantes sin sesión -->
+    <div id="panelGuard" class="guard">
+      <img src="assets/img/logo.svg" alt="" width="64" height="64">
+      <h2>Esta sección es solo para negocios y empresas</h2>
+      <p>Inicia sesión o registra tu negocio con tu <strong>cédula o RUC</strong> para publicar vacantes de empleo y promociones.</p>
+      <div class="guard__actions">
+        <button type="button" class="btn btn--primary btn--lg" data-action="open-auth" data-mode="login">Iniciar sesión</button>
+        <button type="button" class="btn btn--secondary btn--lg" data-action="open-auth" data-mode="register">Registrar mi negocio</button>
+      </div>
+      <p class="muted small">¿Buscas empleo? No necesitas cuenta: <a href="#empleos">mira las vacantes</a> o <a href="#hoja-de-vida">publica tu hoja de vida</a>.</p>
+    </div>
+
+    <div id="panelContent" class="publish" hidden>
+      <div id="publishTabs" class="publish-tabs publish-tabs--2" role="tablist" aria-label="Tipo de publicación">
+        <button type="button" role="tab" id="tab-vacante" data-tab="vacante" aria-controls="panel-vacante" aria-selected="true" class="publish-tab publish-tab--job">
+          <svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg>
+          <span><strong>Publicar vacante</strong><small>Busca personal para tu negocio</small></span>
+        </button>
+        <button type="button" role="tab" id="tab-promocion" data-tab="promocion" aria-controls="panel-promocion" aria-selected="false" tabindex="-1" class="publish-tab publish-tab--promo">
+          <svg class="icon" aria-hidden="true"><use href="#i-tag"></use></svg>
+          <span><strong>Publicar promoción</strong><small>Da a conocer tus ofertas y descuentos</small></span>
+        </button>
+      </div>
+
+    <!-- ---------- PANEL: VACANTE ---------- -->
+    <div id="panel-vacante" role="tabpanel" aria-labelledby="tab-vacante" class="publish-panel">
+      <form id="jobForm" class="form-card js-validate" novalidate>
+        <h2 class="form-card__title">Datos de la vacante</h2>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="jobTitle">Cargo o puesto <span class="req" aria-hidden="true">*</span></label>
+            <input id="jobTitle" name="title" type="text" maxlength="80" placeholder="Ej. Vendedor/a de mostrador" data-rules="required" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="jobCompany">Nombre del negocio o empresa <span class="req" aria-hidden="true">*</span></label>
+            <input id="jobCompany" name="company" type="text" maxlength="80" placeholder="Ej. Almacén La Frontera" data-rules="required" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="jobCategory">Área <span class="req" aria-hidden="true">*</span></label>
+            <select id="jobCategory" name="category" data-fill="jobCategories" data-placeholder="Selecciona un área" data-rules="required"></select>
+          </div>
+          <div class="field">
+            <label for="jobDeadline">Recibe postulaciones hasta <span class="req" aria-hidden="true">*</span></label>
+            <input id="jobDeadline" name="deadline" type="date" data-rules="required future">
+          </div>
+          <div class="field">
+            <label for="jobCanton">Cantón <span class="req" aria-hidden="true">*</span></label>
+            <select id="jobCanton" name="canton" data-fill="cantones" data-placeholder="Selecciona el cantón" data-rules="required"></select>
+          </div>
+          <div class="field">
+            <label for="jobParroquia">Parroquia</label>
+            <select id="jobParroquia" name="parroquia" data-parroquia-of="jobCanton"></select>
+          </div>
+          <div class="field">
+            <label for="jobModality">Modalidad <span class="req" aria-hidden="true">*</span></label>
+            <select id="jobModality" name="modality" data-fill="modalidades" data-rules="required"></select>
+          </div>
+          <div class="field">
+            <label for="jobContract">Tipo de contrato <span class="req" aria-hidden="true">*</span></label>
+            <select id="jobContract" name="contract" data-fill="contratos" data-rules="required"></select>
+          </div>
+        </div>
+
+        <fieldset class="field-group">
+          <legend>Remuneración</legend>
+          <div class="form-grid form-grid--3">
+            <div class="field">
+              <label for="jobSalaryMin">Desde (USD)</label>
+              <input id="jobSalaryMin" name="salaryMin" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ej. 470" data-rules="money">
+            </div>
+            <div class="field">
+              <label for="jobSalaryMax">Hasta (USD)</label>
+              <input id="jobSalaryMax" name="salaryMax" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ej. 550" data-rules="money">
+            </div>
+            <div class="field">
+              <label for="jobSalaryPeriod">Periodo</label>
+              <select id="jobSalaryPeriod" name="salaryPeriod">
+                <option value="mensual">Mensual</option>
+                <option value="diario">Por día</option>
+                <option value="hora">Por hora</option>
+              </select>
+            </div>
+          </div>
+          <p class="hint" id="jobSalaryHint">Déjalo vacío para mostrar “A convenir”. En tiempo completo, recuerda respetar el Salario Básico Unificado vigente y la afiliación al IESS.</p>
+        </fieldset>
+
+        <div class="field">
+          <label for="jobDescription">Descripción del puesto <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="jobDescription" name="description" rows="4" maxlength="600" placeholder="¿Qué hará la persona? ¿Cuál es el horario?" data-rules="required" data-counter></textarea>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="jobRequirements">Requisitos (uno por línea)</label>
+            <textarea id="jobRequirements" name="requirements" rows="4" maxlength="500" placeholder="Bachillerato completo&#10;Buena atención al cliente" data-counter></textarea>
+          </div>
+          <div class="field">
+            <label for="jobBenefits">Beneficios</label>
+            <textarea id="jobBenefits" name="benefits" rows="4" maxlength="250" placeholder="Ej. IESS, alimentación, comisiones, capacitación" data-counter></textarea>
+          </div>
+        </div>
+
+        <label class="switch switch--card"><input type="checkbox" name="firstJob"><span><strong>Apta para primer empleo</strong> · Acepto postulantes sin experiencia</span></label>
+
+        <fieldset class="field-group">
+          <legend>Contacto para postular <small>(al menos uno)</small></legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="jobPhone">WhatsApp</label>
+              <input id="jobPhone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="09XXXXXXXX" data-rules="phone" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="jobEmail">Correo electrónico</label>
+              <input id="jobEmail" name="email" type="email" maxlength="100" placeholder="empleo@minegocio.com" data-rules="email" autocomplete="email">
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label class="check"><input id="jobConsent" type="checkbox" data-rules="required"><span>Confirmo que la vacante es real y cumple con la normativa laboral del Ecuador. <span class="req" aria-hidden="true">*</span></span></label>
+        </div>
+
+        <div class="form-actions">
+          <button type="reset" class="btn btn--ghost">Limpiar</button>
+          <button type="submit" class="btn btn--primary btn--lg">Publicar vacante <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+        </div>
+      </form>
+
+      <aside class="preview" aria-label="Vista previa de la vacante">
+        <p class="preview__label"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg> Vista previa en vivo</p>
+        <div id="jobPreview" class="preview__card" inert></div>
+        <div class="tips">
+          <h3>Consejos para atraer postulantes</h3>
+          <ul>
+            <li>Usa un cargo claro y conocido (“Mesero/a”, no “Colaborador polifuncional”).</li>
+            <li>Indica el salario: las ofertas con monto reciben más postulaciones.</li>
+            <li>Marca “primer empleo” si puedes capacitar: ayudas a los jóvenes del Carchi.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <!-- ---------- PANEL: PROMOCIÓN ---------- -->
+    <div id="panel-promocion" role="tabpanel" aria-labelledby="tab-promocion" class="publish-panel" hidden>
+      <form id="promoForm" class="form-card js-validate" novalidate>
+        <h2 class="form-card__title">Tu promoción</h2>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="promoBusiness">Nombre del negocio <span class="req" aria-hidden="true">*</span></label>
+            <input id="promoBusiness" name="business" type="text" maxlength="60" placeholder="Ej. Panadería La Espiga" data-rules="required" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="promoCategory">Categoría <span class="req" aria-hidden="true">*</span></label>
+            <select id="promoCategory" name="category" data-fill="promoCategories" data-placeholder="Selecciona una categoría" data-rules="required"></select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="promoTitle">Título de la promoción <span class="req" aria-hidden="true">*</span></label>
+          <input id="promoTitle" name="title" type="text" maxlength="70" placeholder="Ej. 2x1 en pan de leche los martes" data-rules="required">
+        </div>
+        <div class="field">
+          <label for="promoDescription">Descripción <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="promoDescription" name="description" rows="3" maxlength="240" placeholder="¿Qué incluye? ¿Hay condiciones?" data-rules="required" data-counter></textarea>
+        </div>
+
+        <fieldset class="field-group">
+          <legend>Precio o descuento <small>(opcional)</small></legend>
+          <div class="form-grid form-grid--3">
+            <div class="field">
+              <label for="promoPrice">Precio de promoción (USD)</label>
+              <input id="promoPrice" name="price" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ej. 8" data-rules="money">
+            </div>
+            <div class="field">
+              <label for="promoOldPrice">Precio anterior (USD)</label>
+              <input id="promoOldPrice" name="oldPrice" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ej. 12" data-rules="money">
+            </div>
+            <div class="field">
+              <label for="promoBadge">Etiqueta</label>
+              <input id="promoBadge" name="badge" type="text" maxlength="10" placeholder="-20%, 2x1, Gratis">
+            </div>
+          </div>
+          <p class="hint">Si escribes los dos precios, calculamos el porcentaje de descuento automáticamente.</p>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>Ubicación y vigencia</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="promoCanton">Cantón <span class="req" aria-hidden="true">*</span></label>
+              <select id="promoCanton" name="canton" data-fill="cantones" data-placeholder="Selecciona el cantón" data-rules="required"></select>
+            </div>
+            <div class="field">
+              <label for="promoParroquia">Parroquia</label>
+              <select id="promoParroquia" name="parroquia" data-parroquia-of="promoCanton"></select>
+            </div>
+            <div class="field">
+              <label for="promoAddress">Dirección o referencia <span class="req" aria-hidden="true">*</span></label>
+              <input id="promoAddress" name="address" type="text" maxlength="100" placeholder="Ej. Calle Sucre y Junín" data-rules="required" autocomplete="street-address">
+            </div>
+            <div class="field">
+              <label for="promoHours">Horario de atención</label>
+              <input id="promoHours" name="hours" type="text" maxlength="60" placeholder="Ej. Lun–Sáb 08:00–19:00">
+            </div>
+            <div class="field">
+              <label for="promoValidUntil">Válida hasta <span class="req" aria-hidden="true">*</span></label>
+              <input id="promoValidUntil" name="validUntil" type="date" data-rules="required future">
+            </div>
+            <div class="field">
+              <label for="promoPhone">WhatsApp del negocio <span class="req" aria-hidden="true">*</span></label>
+              <input id="promoPhone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="09XXXXXXXX" data-rules="required phone" autocomplete="tel">
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label class="check"><input id="promoConsent" type="checkbox" data-rules="required"><span>Confirmo que la promoción es real y la respetaré hasta la fecha indicada. <span class="req" aria-hidden="true">*</span></span></label>
+        </div>
+
+        <div class="form-actions">
+          <button type="reset" class="btn btn--ghost">Limpiar</button>
+          <button type="submit" class="btn btn--promo btn--lg">Publicar promoción <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+        </div>
+      </form>
+
+      <aside class="preview" aria-label="Vista previa de la promoción">
+        <p class="preview__label"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg> Vista previa en vivo</p>
+        <div id="promoPreview" class="preview__card" inert></div>
+        <div class="tips">
+          <h3>Consejos para vender más</h3>
+          <ul>
+            <li>Un título corto con el beneficio: “-20% en…”, “2x1 en…”.</li>
+            <li>Pon una fecha límite cercana: genera urgencia.</li>
+            <li>Agrega una referencia fácil de ubicar (“frente al parque”).</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+      <!-- ---------- MIS PUBLICACIONES ---------- -->
+      <section class="mine" id="misPublicaciones" aria-labelledby="mineTitle">
+        <div class="mine__head">
+          <h2 id="mineTitle">Mis publicaciones <span id="mineCount" class="count-badge count-badge--soft">0</span></h2>
+          <button type="button" class="btn btn--ghost btn--sm" data-action="logout"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg> Cerrar sesión</button>
+        </div>
+        <p class="muted small">Solo tú puedes eliminar las publicaciones de tu negocio.</p>
+        <ul id="mineList" class="mine__list"></ul>
+      </section>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================================
+     VISTA: PUBLICAR HOJA DE VIDA (pública, sin cuenta)
+     ============================================================================= -->
+<section class="view" id="view-hoja-de-vida" data-view="hoja-de-vida" aria-labelledby="cvPageTitle" hidden>
+  <header class="page-hero page-hero--cv">
+    <div class="container">
+      <p class="kicker">Para quienes buscan empleo</p>
+      <h1 id="cvPageTitle">Publica tu hoja de vida gratis</h1>
+      <p class="lead">No necesitas crear una cuenta. Los negocios del Carchi verán tu perfil en <a href="#talento">Hojas de vida</a> y te escribirán por WhatsApp o correo.</p>
+    </div>
+  </header>
+
+  <div class="container publish">
+    <div class="publish-panel">
+      <form id="cvForm" class="form-card js-validate" novalidate>
+        <h2 class="form-card__title">Tu hoja de vida</h2>
+
+        <fieldset class="field-group">
+          <legend>Datos básicos</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="cvName">Nombre y apellido <span class="req" aria-hidden="true">*</span></label>
+              <input id="cvName" name="name" type="text" maxlength="60" placeholder="Ej. Daniela Pozo" data-rules="required fullname" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="cvHeadline">Perfil o cargo que buscas <span class="req" aria-hidden="true">*</span></label>
+              <input id="cvHeadline" name="headline" type="text" maxlength="70" placeholder="Ej. Asistente administrativa" data-rules="required">
+            </div>
+            <div class="field">
+              <label for="cvCanton">Cantón donde vives <span class="req" aria-hidden="true">*</span></label>
+              <select id="cvCanton" name="canton" data-fill="cantones" data-placeholder="Selecciona el cantón" data-rules="required"></select>
+            </div>
+            <div class="field">
+              <label for="cvParroquia">Parroquia</label>
+              <select id="cvParroquia" name="parroquia" data-parroquia-of="cvCanton"></select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cvSummary">Sobre mí <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="cvSummary" name="summary" rows="3" maxlength="300" placeholder="Cuéntales en 2 o 3 frases quién eres y qué te motiva." data-rules="required" data-counter></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>Formación y experiencia</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="cvEducation">Nivel de formación <span class="req" aria-hidden="true">*</span></label>
+              <select id="cvEducation" name="education" data-fill="niveles" data-placeholder="Selecciona tu nivel" data-rules="required"></select>
+            </div>
+            <div class="field">
+              <label for="cvEducationDetail">Título o carrera</label>
+              <input id="cvEducationDetail" name="educationDetail" type="text" maxlength="90" placeholder="Ej. Bachillerato en Contabilidad">
+            </div>
+            <div class="field">
+              <label for="cvCategory">Área de interés <span class="req" aria-hidden="true">*</span></label>
+              <select id="cvCategory" name="category" data-fill="jobCategories" data-placeholder="Selecciona un área" data-rules="required"></select>
+            </div>
+            <div class="field">
+              <label for="cvExperienceYears">Experiencia <span class="req" aria-hidden="true">*</span></label>
+              <select id="cvExperienceYears" name="experienceYears" data-rules="required">
+                <option value="">Selecciona</option>
+                <option value="0">Sin experiencia (primer empleo)</option>
+                <option value="1">Hasta 1 año</option>
+                <option value="2">De 1 a 3 años</option>
+                <option value="4">De 3 a 5 años</option>
+                <option value="6">Más de 5 años</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cvExperience">Experiencia o prácticas</label>
+            <textarea id="cvExperience" name="experience" rows="3" maxlength="500" placeholder="Prácticas, voluntariados, negocio familiar… ¡todo cuenta!" data-counter></textarea>
+          </div>
+          <div class="field">
+            <label for="cvSkills">Habilidades <span class="req" aria-hidden="true">*</span></label>
+            <input id="cvSkills" name="skills" type="text" maxlength="200" placeholder="Separadas por comas: Excel, atención al cliente, inglés básico" data-rules="required" aria-describedby="cvSkillsHint">
+            <p class="hint" id="cvSkillsHint">Escribe entre 3 y 6 habilidades separadas por comas.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>Disponibilidad y contacto</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="cvAvailability">Disponibilidad <span class="req" aria-hidden="true">*</span></label>
+              <select id="cvAvailability" name="availability" data-fill="disponibilidad" data-rules="required"></select>
+            </div>
+            <div class="field">
+              <label for="cvModality">Modalidad preferida</label>
+              <select id="cvModality" name="modality" data-fill="modalidades" data-placeholder="Cualquiera"></select>
+            </div>
+            <div class="field">
+              <label for="cvPhone">WhatsApp <span class="req" aria-hidden="true">*</span></label>
+              <input id="cvPhone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="09XXXXXXXX" data-rules="required phone" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="cvEmail">Correo electrónico</label>
+              <input id="cvEmail" name="email" type="email" maxlength="100" placeholder="tucorreo@ejemplo.com" data-rules="email" autocomplete="email">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="field-group">
+          <legend>Archivo de hoja de vida <small>(opcional)</small></legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="cvUrl">Enlace a tu CV (Drive, OneDrive, LinkedIn)</label>
+              <input id="cvUrl" name="cvUrl" type="url" maxlength="300" placeholder="https://..." data-rules="url">
+            </div>
+            <div class="field">
+              <label for="cvFile">O sube tu CV en PDF</label>
+              <div class="file-drop">
+                <input id="cvFile" name="cvFile" type="file" accept=".pdf,application/pdf" data-rules="pdf">
+                <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
+                <span data-file-label>Elegir archivo PDF · máx. 5 MB</span>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label class="check"><input id="cvConsent" type="checkbox" data-rules="required"><span>Autorizo que mi perfil y mis datos de contacto sean visibles para empleadores en esta plataforma (Ley Orgánica de Protección de Datos Personales). <span class="req" aria-hidden="true">*</span></span></label>
+        </div>
+        <div class="field">
+          <label class="check"><input id="cvAge" type="checkbox" data-rules="required"><span>Soy mayor de 18 años o publico con autorización de mi representante legal. <span class="req" aria-hidden="true">*</span></span></label>
+        </div>
+
+        <div class="form-actions">
+          <button type="reset" class="btn btn--ghost">Limpiar</button>
+          <button type="submit" class="btn btn--talent btn--lg">Publicar hoja de vida <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+        </div>
+      </form>
+
+      <aside class="preview" aria-label="Vista previa de la hoja de vida">
+        <p class="preview__label"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg> Vista previa en vivo</p>
+        <div id="cvPreview" class="preview__card" inert></div>
+        <div class="tips">
+          <h3>Consejos para destacar</h3>
+          <ul>
+            <li>¿Sin experiencia? Menciona prácticas, voluntariados o el negocio familiar.</li>
+            <li>Escribe habilidades concretas: “Excel”, “caja”, “licencia tipo B”.</li>
+            <li>Revisa que tu WhatsApp esté correcto: por ahí te contactarán.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+
+    <section id="myCvsSection" class="mine" aria-labelledby="myCvsTitle" hidden>
+      <div class="mine__head"><h2 id="myCvsTitle">Hojas de vida publicadas desde este dispositivo</h2></div>
+      <p class="muted small">Puedes eliminarlas cuando consigas empleo. Se guardan solo en este navegador.</p>
+      <ul id="myCvsList" class="mine__list"></ul>
+    </section>
+  </div>
+</section>
+
+</main>
+
+<!-- ================================ PIE DE PÁGINA ================================ -->
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a class="brand brand--light" href="#inicio">
+        <img src="assets/img/logo.svg" alt="" width="38" height="38">
+        <span class="brand__text">Conecta<strong>Carchi</strong></span>
+      </a>
+      <p>Conectamos el talento de nuestra provincia con los negocios que la hacen crecer.</p>
+    </div>
+    <nav class="footer__col" aria-label="Para quienes buscan empleo">
+      <h2>Busco empleo</h2>
+      <a href="#empleos">Ver vacantes</a>
+      <a href="#hoja-de-vida">Publicar hoja de vida</a>
+      <a href="#promociones">Promociones</a>
+    </nav>
+    <nav class="footer__col" aria-label="Para negocios">
+      <h2>Tengo un negocio</h2>
+      <a href="#panel/vacante">Publicar vacante</a>
+      <a href="#talento">Buscar talento</a>
+      <a href="#panel/promocion">Publicar promoción</a>
+    </nav>
+    <div class="footer__col">
+      <h2>Proyecto</h2>
+      <a href="#panel">Panel de mi negocio</a>
+      <a href="#reflexion">Reflexión final</a>
+      <a href="#cantones">Cantones</a>
+      <button type="button" class="footer__link-btn" data-action="reset-data">Restablecer datos de ejemplo</button>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>© <span id="year">2026</span> Conecta Carchi · Proyecto demostrativo. Los datos de ejemplo son ficticios.</p>
+    <p>Hecho con orgullo en el Carchi, Ecuador.</p>
+  </div>
+</footer>
+
+<!-- ================================ DIÁLOGOS ================================ -->
+<dialog id="detailDialog" class="modal" aria-labelledby="detailTitle">
+  <div class="modal__scroll">
+    <button type="button" class="icon-btn modal__close" data-action="close-dialog" aria-label="Cerrar">
+      <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+    </button>
+    <div id="detailBody" class="detail"></div>
+  </div>
+</dialog>
+
+<dialog id="authDialog" class="modal modal--auth" aria-labelledby="authTitle">
+  <div class="modal__scroll">
+    <button type="button" class="icon-btn modal__close" data-action="close-dialog" aria-label="Cerrar">
+      <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+    </button>
+    <div class="auth">
+      <img src="assets/img/logo.svg" alt="" width="48" height="48">
+      <p class="kicker">Solo para negocios y empresas</p>
+      <h2 id="authTitle">Ingresa a tu cuenta de negocio</h2>
+
+      <div class="auth-tabs" role="tablist" aria-label="Acceso">
+        <button type="button" role="tab" id="authTabLogin" aria-controls="loginForm" aria-selected="true" data-action="auth-mode" data-mode="login">Iniciar sesión</button>
+        <button type="button" role="tab" id="authTabRegister" aria-controls="registerForm" aria-selected="false" data-action="auth-mode" data-mode="register">Registrarme</button>
+      </div>
+
+      <!-- INICIAR SESIÓN -->
+      <form id="loginForm" class="auth-form js-validate" role="tabpanel" aria-labelledby="authTabLogin" novalidate>
+        <div class="field">
+          <label for="loginDoc">Cédula o RUC <span class="req" aria-hidden="true">*</span></label>
+          <input id="loginDoc" name="doc" type="text" inputmode="numeric" maxlength="13" placeholder="10 o 13 dígitos" data-rules="required cedulaRuc" autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="loginPassword">Contraseña <span class="req" aria-hidden="true">*</span></label>
+          <input id="loginPassword" name="password" type="password" placeholder="Tu contraseña" data-rules="required" autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg btn--block">Iniciar sesión</button>
+
+        <div class="demo-box">
+          <strong>Cuentas de demostración</strong>
+          <div class="demo-box__buttons">
+            <button type="button" class="btn btn--secondary btn--sm" data-action="demo-login" data-doc="0401234562">Con cédula</button>
+            <button type="button" class="btn btn--secondary btn--sm" data-action="demo-login" data-doc="0491234563001">Con RUC</button>
+          </div>
+          <small>Contraseña: demo1234</small>
+        </div>
+        <p class="auth__switch">¿Tu negocio aún no tiene cuenta? <button type="button" class="link-btn" data-action="auth-mode" data-mode="register">Regístralo gratis</button></p>
+      </form>
+
+      <!-- REGISTRO -->
+      <form id="registerForm" class="auth-form js-validate" role="tabpanel" aria-labelledby="authTabRegister" novalidate hidden>
+        <fieldset class="field">
+          <legend>Registrarme con</legend>
+          <div class="segmented segmented--doc">
+            <label><input type="radio" name="docType" value="cedula" checked><span>Cédula</span></label>
+            <label><input type="radio" name="docType" value="ruc"><span>RUC</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="regDoc" id="regDocLabel">Número de cédula <span class="req" aria-hidden="true">*</span></label>
+          <input id="regDoc" name="doc" type="text" inputmode="numeric" maxlength="10" data-rules="required cedulaRuc" autocomplete="off">
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="regOwner">Nombre del responsable <span class="req" aria-hidden="true">*</span></label>
+            <input id="regOwner" name="owner" type="text" maxlength="60" placeholder="Nombre y apellido" data-rules="required fullname" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="regBusiness">Nombre del negocio <span class="req" aria-hidden="true">*</span></label>
+            <input id="regBusiness" name="business" type="text" maxlength="60" placeholder="Ej. Panadería La Espiga" data-rules="required" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="regCanton">Cantón <span class="req" aria-hidden="true">*</span></label>
+            <select id="regCanton" name="canton" data-fill="cantones" data-placeholder="Selecciona el cantón" data-rules="required"></select>
+          </div>
+          <div class="field">
+            <label for="regPhone">WhatsApp <span class="req" aria-hidden="true">*</span></label>
+            <input id="regPhone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="09XXXXXXXX" data-rules="required phone" autocomplete="tel">
+          </div>
+        </div>
+        <div class="field">
+          <label for="regEmail">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+          <input id="regEmail" name="email" type="email" maxlength="100" placeholder="negocio@correo.com" data-rules="required email" autocomplete="email">
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="regPassword">Contraseña <span class="req" aria-hidden="true">*</span></label>
+            <input id="regPassword" name="password" type="password" placeholder="Mínimo 6 caracteres" data-rules="required password" autocomplete="new-password">
+          </div>
+          <div class="field">
+            <label for="regPassword2">Repite la contraseña <span class="req" aria-hidden="true">*</span></label>
+            <input id="regPassword2" name="password2" type="password" data-rules="required" autocomplete="new-password">
+          </div>
+        </div>
+        <div class="field">
+          <label class="check"><input id="regTerms" type="checkbox" data-rules="required"><span>Confirmo que represento a este negocio y acepto publicar información real. <span class="req" aria-hidden="true">*</span></span></label>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg btn--block">Crear cuenta de negocio</button>
+        <p class="auth__switch">¿Ya tienes cuenta? <button type="button" class="link-btn" data-action="auth-mode" data-mode="login">Inicia sesión</button></p>
+        <p class="hint auth__note"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg> ¿Buscas empleo? No necesitas cuenta: <a href="#hoja-de-vida" data-action="close-dialog">publica tu hoja de vida aquí</a>.</p>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="confirmDialog" class="modal modal--small" aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
+  <form method="dialog" class="confirm">
+    <span class="confirm__icon"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg></span>
+    <h2 id="confirmTitle">¿Confirmar?</h2>
+    <p id="confirmMessage"></p>
+    <div class="confirm__actions">
+      <button type="submit" value="cancel" class="btn btn--ghost">Cancelar</button>
+      <button type="submit" value="ok" id="confirmOk" class="btn btn--primary">Confirmar</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Avisos -->
+<div id="toastRegion" class="toast-region" aria-live="polite"></div>
+
+</body>
+</html>
